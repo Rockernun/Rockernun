@@ -7,7 +7,7 @@
 &nbsp;
 
 ### 🤝 OpenSource Contribution
-> **eGovFramework VSCode Initializr**: [fix: AOP 트랜잭션 설정 템플릿에서 txAdvisor의 잘못된 직접 메서드 호출 수정](https://github.com/eGovFramework/egovframe-vscode-initializr/pull/12)
+> **eGovFramework VSCode Initializr**: [eGovFrame VSCode Initializr 오픈소스 기여 - txAdvisor 직접 호출 안티패턴 수정](https://velog.io/@rocker_nun/eGovFrame-VSCode-Initializr-%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4-%EA%B8%B0%EC%97%AC-txAdvisor-%EC%A7%81%EC%A0%91-%ED%98%B8%EC%B6%9C-%EC%95%88%ED%8B%B0%ED%8C%A8%ED%84%B4-%EC%88%98%EC%A0%95)
 
 > **TEAMMATES project**: [[#13304] Refactoring for Unit Test Access Controls
 ](https://github.com/TEAMMATES/teammates/pull/13404) 
