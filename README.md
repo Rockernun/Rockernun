@@ -25,14 +25,6 @@
 
 > **Nomad Coders 리액트 10주 완성반 5기 `2024.06 ~ 2024.08`**
 
-
-&nbsp;
-
-### 🤔 Current learning tech stack
-
-[![My Skills](https://skillicons.dev/icons?i=spring&theme=dark)](https://skillicons.dev)
-[![My Skills](https://skillicons.dev/icons?i=redis&theme=dark)](https://skillicons.dev)
-
 &nbsp;
 
 ### 🛠 Skills
@@ -41,6 +33,7 @@
 [![My Skills](https://skillicons.dev/icons?i=spring&theme=dark)](https://skillicons.dev)
 [![My Skills](https://skillicons.dev/icons?i=hibernate&theme=dark)](https://skillicons.dev)
 [![My Skills](https://skillicons.dev/icons?i=mysql&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=redis&theme=dark)](https://skillicons.dev)
 [![My Skills](https://skillicons.dev/icons?i=git&theme=dark)](https://skillicons.dev)
 [![My Skills](https://skillicons.dev/icons?i=githubactions&theme=dark)](https://skillicons.dev)
 [![My Skills](https://skillicons.dev/icons?i=docker&theme=dark)](https://skillicons.dev)
